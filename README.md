@@ -33,12 +33,12 @@ Prof. Daniel Porto.
 - Paula Vycthoria de Araújo Lima	170112446
 - Ian Pereira Silva	241024286
 - Henrique Martins Fortes	211061879
+- Gabriel Balder Oliveira Lemos	231013618
 
-### 📜 "Duolingo" - Histórias	
+### 📜 "Duolingo" - Histórias	/ Gamificação
 - Nyvea Paula Tavares Monteiro	241040207
 - Luciana Alves Pereira	231003489
-
-### 🎮 "Duolingo" - Gamificação	
+- Gabriel Cardoso do nascimento	202006528
 - Leonardo Mileo	241032690
 - Artur	241002485
 - João Pedro de Lima Araujo	211010421
@@ -56,6 +56,7 @@ Prof. Daniel Porto.
 - Maria Luiza	221010372
 - Enzo Maciel de Carvalho	242039013
 - Thelma Evangelista dos Santos	231003513
+- Pedro Fernandes de Oliveira	231006177
 
 ### 🔐 Segurança	
 - Maria Vitória
@@ -77,11 +78,8 @@ Prof. Daniel Porto.
 - Carlos Eduardo	200036131
 
 **🚨 Pessoas sem grupo definido:**
-- Gabriel Balder Oliveira Lemos	231013618
-- Gabriel Cardoso do nascimento	202006528
 - Caio Yuri de Moura Passos	221002011
 - Arthur Guilherme Souza	241002420
-- Pedro Fernandes de Oliveira	231006177
 - Matheus Fellet	222015201
 
 ### ❗Pendências
