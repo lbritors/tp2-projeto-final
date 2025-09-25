@@ -57,6 +57,7 @@ Prof. Daniel Porto.
 - Enzo Maciel de Carvalho	242039013
 - Thelma Evangelista dos Santos	231003513
 - Pedro Fernandes de Oliveira	231006177
+- Matheus Fellet	222015201
 
 ### 🔐 Segurança	
 - Maria Vitória
@@ -80,7 +81,6 @@ Prof. Daniel Porto.
 **🚨 Pessoas sem grupo definido:**
 - Caio Yuri de Moura Passos	221002011
 - Arthur Guilherme Souza	241002420
-- Matheus Fellet	222015201
 
 ### ❗Pendências
 
